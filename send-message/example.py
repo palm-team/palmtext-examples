@@ -1,0 +1,12 @@
+import requests
+
+resp = requests.post(
+    'https://api.palmtext.com/api/v1/messages',
+    headers={'X-API-Key': 'YOUR_NUMBER_KEY'},
+    json={
+        'from': '+15550001234',
+        'to': '+15550005678',
+        'content': 'Hello from PalmText!'
+    }
+)
+print(resp.json())
